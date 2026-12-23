@@ -1,0 +1,40 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Berkas sementara dan hasil ekspor lokal
+*.tmp
+*.log
+.cache/
+tmp/
+exports/
+
+# Media mentah besar tidak disimpan di repo panduan ini
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.psd
+*.ai
+
+# Rahasia dan konfigurasi lokal
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+token*.json
+secrets/
+
+# Data pribadi dan daftar kontak
+data-pelanggan/
+daftar-kontak.*
+*.vcf
